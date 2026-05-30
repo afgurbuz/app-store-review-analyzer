@@ -1,0 +1,6 @@
+# Analysis output produced at runtime — not part of the skill itself
+app-store-reviews/
+
+# Python
+__pycache__/
+*.pyc
